@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "path": "photos/1.webp",
+    "subject": "Fachada aérea",
+    "size": [
+      1536,
+      1149
+    ],
+    "orientation": "horizontal",
+    "perspective": "aérea",
+    "move": "revelación",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 2,
+    "path": "photos/2.webp",
+    "subject": "Canal detrás de la fachada",
+    "size": [
+      1536,
+      1149
+    ],
+    "orientation": "horizontal",
+    "perspective": "aérea",
+    "move": "revelación",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 3,
+    "path": "photos/3.webp",
+    "subject": "Fachada aérea crepúsculo",
+    "size": [
+      1536,
+      1029
+    ],
+    "orientation": "horizontal",
+    "perspective": "aérea",
+    "move": "revelación",
+    "potential": "reserva",
+    "notes": "Crepúsculo. Posible edición"
+  },
+  {
+    "id": 4,
+    "path": "photos/4.webp",
+    "subject": "Acceso lateral",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 5,
+    "path": "photos/5.webp",
+    "subject": "Acceso lateral crepúsculo",
+    "size": [
+      1536,
+      1029
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": "Crepúsculo. Posible edición"
+  },
+  {
+    "id": 6,
+    "path": "photos/6.webp",
+    "subject": "Fachada frontal",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "frontal",
+    "move": "avance leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 7,
+    "path": "photos/7.webp",
+    "subject": "Garaje y número",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 8,
+    "path": "photos/8.webp",
+    "subject": "Entrada cubierta",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 9,
+    "path": "photos/9.webp",
+    "subject": "Vestíbulo",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "frontal",
+    "move": "avance leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 10,
+    "path": "photos/10.webp",
+    "subject": "Sala hacia cocina",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 11,
+    "path": "photos/11.webp",
+    "subject": "Sala y ventanales",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 12,
+    "path": "photos/12.webp",
+    "subject": "Sala amueblada",
+    "size": [
+      1536,
+      1029
+    ],
+    "orientation": "horizontal",
+    "perspective": "frontal",
+    "move": "avance leve",
+    "potential": "reserva",
+    "notes": "Probable virtual staging. Excluir"
+  },
+  {
+    "id": 13,
+    "path": "photos/13.webp",
+    "subject": "Cocina y entrada",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 14,
+    "path": "photos/14.webp",
+    "subject": "Sala desde pasillo",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "frontal",
+    "move": "avance leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 15,
+    "path": "photos/15.webp",
+    "subject": "Espacio abierto",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": "Espacio abierto, no afirmar que es dormitorio"
+  },
+  {
+    "id": 16,
+    "path": "photos/16.webp",
+    "subject": "Isla frontal",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "frontal",
+    "move": "avance leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 17,
+    "path": "photos/17.webp",
+    "subject": "Encimera",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 18,
+    "path": "photos/18.webp",
+    "subject": "Cocina diagonal",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 19,
+    "path": "photos/19.webp",
+    "subject": "Isla y ventanal",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 20,
+    "path": "photos/20.webp",
+    "subject": "Pasillo de cocina",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 21,
+    "path": "photos/21.webp",
+    "subject": "Despensa",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 22,
+    "path": "photos/22.webp",
+    "subject": "Sala desde terraza",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 23,
+    "path": "photos/23.webp",
+    "subject": "Habitación con vista al canal",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 24,
+    "path": "photos/24.webp",
+    "subject": "Habitación frontal al canal",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "frontal",
+    "move": "avance leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 25,
+    "path": "photos/25.webp",
+    "subject": "Medio baño",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 26,
+    "path": "photos/26.webp",
+    "subject": "Baño doble lavabo",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 27,
+    "path": "photos/27.webp",
+    "subject": "Baño y paso",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": "Paso con armarios, no confirmar vestidor"
+  },
+  {
+    "id": 28,
+    "path": "photos/28.webp",
+    "subject": "Bañera y ducha",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 29,
+    "path": "photos/29.webp",
+    "subject": "Ducha",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 30,
+    "path": "photos/30.webp",
+    "subject": "Baño con ventana",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 31,
+    "path": "photos/31.webp",
+    "subject": "Baño con ducha",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 32,
+    "path": "photos/32.webp",
+    "subject": "Lavandería",
+    "size": [
+      1536,
+      1022
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 33,
+    "path": "photos/33.webp",
+    "subject": "Cocina y almacenamiento",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 34,
+    "path": "photos/34.webp",
+    "subject": "Cocina exterior",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "frontal",
+    "move": "avance leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 35,
+    "path": "photos/35.webp",
+    "subject": "Spa y piscina",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 36,
+    "path": "photos/36.webp",
+    "subject": "Lanai",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 37,
+    "path": "photos/37.webp",
+    "subject": "Terraza y canal",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 38,
+    "path": "photos/38.webp",
+    "subject": "Terraza y muelle",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": "Se aprecia el muelle, sin certificar la capacidad"
+  },
+  {
+    "id": 39,
+    "path": "photos/39.webp",
+    "subject": "Piscina longitudinal",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "frontal",
+    "move": "avance leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 40,
+    "path": "photos/40.webp",
+    "subject": "Spa frontal",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "frontal",
+    "move": "avance leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 41,
+    "path": "photos/41.webp",
+    "subject": "Pasarela junto al agua",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 42,
+    "path": "photos/42.webp",
+    "subject": "Muelle y elevador",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 43,
+    "path": "photos/43.webp",
+    "subject": "Muelle lateral",
+    "size": [
+      1536,
+      1023
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 44,
+    "path": "photos/44.webp",
+    "subject": "Canal y muelle aéreo",
+    "size": [
+      1536,
+      1149
+    ],
+    "orientation": "horizontal",
+    "perspective": "aérea",
+    "move": "revelación",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 45,
+    "path": "photos/45.webp",
+    "subject": "Fachada al canal",
+    "size": [
+      1536,
+      1149
+    ],
+    "orientation": "horizontal",
+    "perspective": "frontal",
+    "move": "avance leve",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 46,
+    "path": "photos/46.webp",
+    "subject": "Techo y canal",
+    "size": [
+      1536,
+      1149
+    ],
+    "orientation": "horizontal",
+    "perspective": "aérea",
+    "move": "revelación",
+    "potential": "alta",
+    "notes": ""
+  },
+  {
+    "id": 47,
+    "path": "photos/47.webp",
+    "subject": "Fachada posterior oblicua",
+    "size": [
+      1536,
+      1149
+    ],
+    "orientation": "horizontal",
+    "perspective": "oblicua",
+    "move": "lateral leve",
+    "potential": "reserva",
+    "notes": ""
+  },
+  {
+    "id": 48,
+    "path": "photos/48.webp",
+    "subject": "Parcela cenital resaltada",
+    "size": [
+      1536,
+      1149
+    ],
+    "orientation": "horizontal",
+    "perspective": "aérea",
+    "move": "revelación",
+    "potential": "reserva",
+    "notes": "Parcela resaltada"
+  },
+  {
+    "id": 49,
+    "path": "photos/49.webp",
+    "subject": "Canal con parcela resaltada",
+    "size": [
+      1536,
+      1149
+    ],
+    "orientation": "horizontal",
+    "perspective": "aérea",
+    "move": "revelación",
+    "potential": "reserva",
+    "notes": "Parcela resaltada"
+  },
+  {
+    "id": 50,
+    "path": "photos/50.webp",
+    "subject": "Entorno con parcela resaltada",
+    "size": [
+      1536,
+      1149
+    ],
+    "orientation": "horizontal",
+    "perspective": "aérea",
+    "move": "revelación",
+    "potential": "reserva",
+    "notes": "Parcela resaltada"
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "address": "8124 Tecumseh Circle, Port Charlotte, FL 33981",
+  "mls": "A12098345",
+  "url": "https://www.zillow.com/homedetails/8124-Tecumseh-Cir-Pt-Charlotte-FL-33981/2074413911_zpid/",
+  "photos": {
+    "count": 50,
+    "authorized": true,
+    "virtual_staging": true,
+    "files": [
+      44,
+      42,
+      45,
+      6,
+      15,
+      30,
+      8,
+      11,
+      14,
+      16,
+      18,
+      17,
+      23,
+      24,
+      27,
+      26,
+      36,
+      34,
+      39,
+      40,
+      41,
+      43,
+      38,
+      7,
+      46,
+      9,
+      37,
+      2
+    ],
+    "catalog": "catalog.json",
+    "possible_staging": [
+      12
+    ]
+  },
+  "facts": {
+    "beds": 5,
+    "full_baths": 4,
+    "half_baths": 1,
+    "total_sqft": 5060,
+    "living_sqft": 3080,
+    "year": 2026
+  },
+  "voice": "am_michael",
+  "bpm": null,
+  "duration": 60,
+  "lines": [
+    "Imagine stepping out your back door and onto your boat.",
+    "Welcome to eighty-one twenty-four Tecumseh Circle.",
+    "Five bedrooms, four and a half bathrooms, and over three thousand square feet of living space.",
+    "A fourteen-foot entry opens to twelve-foot ceilings and oversized porcelain tile.",
+    "The Italian-designed kitchen features a sixty-two-square-foot island with waterfall quartz countertops.",
+    "The primary suite overlooks the canal, with two walk-in closets and a spa-inspired bath.",
+    "Outside, enjoy a covered lanai, a summer kitchen, and a heated pool with an overflowing spa.",
+    "A sixty-foot captain’s walk leads to your private dock and ten-thousand-pound boat lift.",
+    "Built with elevated concrete block construction, a metal roof, and impact-resistant windows and doors.",
+    "Experience exceptional waterfront living in Southwest Florida."
+  ],
+  "music": {
+    "source": "https://pixabay.com/music/corporate-cinematic-corporate-645572/",
+    "content_id": true,
+    "artist": "AtlasAudio",
+    "title": "Cinematic Corporate",
+    "voice_approved": true,
+    "file": "Audio_v2/atlasaudio-cinematic-corporate-645572.mp3",
+    "bpm": null
+  },
+  "voice_approved": true,
+  "voice_engine": "Kokoro",
+  "audio_cues": "Audio_v2/Boat-cues.json",
+  "mix": "Audio_v2/Atlas-Boat.wav",
+  "narration": "Audio_v2/Michael-Boat.wav",
+  "audio_approved": true,
+  "shot_plan": "plan.json",
+  "comparison": {
+    "subjects": [
+      "drone",
+      "facade",
+      "living_room",
+      "kitchen",
+      "pool"
+    ],
+    "methods": [
+      "Remotion",
+      "layered_depth",
+      "depth_mesh"
+    ],
+    "status": "depth_ready",
+    "ids": [
+      44,
+      6,
+      11,
+      18,
+      39
+    ]
+  }
+}

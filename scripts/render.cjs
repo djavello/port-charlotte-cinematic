@@ -1,0 +1,13 @@
+const fs = require('node:fs');
+const {execFileSync:run} = require('node:child_process');
+const {resolve} = require('node:path');
+const mix = require('../property.json').mix;
+const output = 'out/8124_Tecumseh_Circle.mp4';
+if(fs.existsSync(output)) throw Error('Guarda la exportación anterior en otra carpeta antes de continuar.');
+for(const dir of ['out','temp']) fs.mkdirSync(dir,{recursive:true});
+process.env.TEMP = process.env.TMP = process.env.TMPDIR = resolve('temp');
+const opts = {stdio:'inherit'};
+run(process.execPath,['scripts/verificar.cjs','--medios'],opts);
+run(process.execPath,['node_modules/@remotion/cli/remotion-cli.js','render','PropertyTour.jsx','Tour','temp/TourMaster.mp4','--concurrency=1','--timeout=90000','--codec=h264','--crf=15','--jpeg-quality=96','--muted'],opts);
+const bin = 'node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe';
+run(fs.existsSync(bin)?bin:'ffmpeg',['-n','-i','temp/TourMaster.mp4','-i',mix,'-map','0:v:0','-map','1:a:0','-c:v','copy','-c:a','aac','-b:a','256k','-t','60','-movflags','+faststart',output],opts);

@@ -1,0 +1,391 @@
+{
+  "status": "provisional",
+  "fps": 30,
+  "frames": 1800,
+  "mix": "Audio_v2/Atlas-Boat.wav",
+  "voice": [
+    [
+      0.52,
+      3.751,
+      "Imagine stepping out your back door and onto your boat."
+    ],
+    [
+      4.32,
+      7.921,
+      "Welcome to eighty-one twenty-four Tecumseh Circle."
+    ],
+    [
+      8.66,
+      14.697,
+      "Five bedrooms, four and a half bathrooms, and over three thousand square feet of living space."
+    ],
+    [
+      15.071,
+      20.512,
+      "A fourteen-foot entry opens to twelve-foot ceilings and oversized porcelain tile."
+    ],
+    [
+      20.886,
+      27.914,
+      "The Italian-designed kitchen features a sixty-two-square-foot island with waterfall quartz countertops."
+    ],
+    [
+      28.288,
+      34.092,
+      "The primary suite overlooks the canal, with two walk-in closets and a spa-inspired bath."
+    ],
+    [
+      34.466,
+      41.061,
+      "Outside, enjoy a covered lanai, a summer kitchen, and a heated pool with an overflowing spa."
+    ],
+    [
+      41.435,
+      47.073,
+      "A sixty-foot captain\u2019s walk leads to your private dock and ten-thousand-pound boat lift."
+    ],
+    [
+      47.447,
+      54.659,
+      "Built with elevated concrete block construction, a metal roof, and impact-resistant windows and doors."
+    ],
+    [
+      55.033,
+      59.0,
+      "Experience exceptional waterfront living in Southwest Florida."
+    ]
+  ],
+  "shots": [
+    {
+      "start_frame": 0,
+      "end_exclusive": 73,
+      "subject": "Canal y muelle a\u00e9reo",
+      "photo": 44
+    },
+    {
+      "start_frame": 73,
+      "end_exclusive": 129,
+      "subject": "Muelle y elevador",
+      "photo": 42
+    },
+    {
+      "start_frame": 129,
+      "end_exclusive": 266,
+      "subject": "Fachada al canal",
+      "photo": 45
+    },
+    {
+      "start_frame": 266,
+      "end_exclusive": 335,
+      "subject": "Fachada frontal",
+      "photo": 6
+    },
+    {
+      "start_frame": 335,
+      "end_exclusive": 391,
+      "subject": "Espacio abierto",
+      "photo": 15
+    },
+    {
+      "start_frame": 391,
+      "end_exclusive": 447,
+      "subject": "Ba\u00f1o con ventana",
+      "photo": 30
+    },
+    {
+      "start_frame": 447,
+      "end_exclusive": 515,
+      "subject": "Entrada cubierta",
+      "photo": 8
+    },
+    {
+      "start_frame": 515,
+      "end_exclusive": 566,
+      "subject": "Sala y ventanales",
+      "photo": 11
+    },
+    {
+      "start_frame": 566,
+      "end_exclusive": 622,
+      "subject": "Sala desde pasillo",
+      "photo": 14
+    },
+    {
+      "start_frame": 622,
+      "end_exclusive": 703,
+      "subject": "Isla frontal",
+      "photo": 16
+    },
+    {
+      "start_frame": 703,
+      "end_exclusive": 772,
+      "subject": "Cocina diagonal",
+      "photo": 18
+    },
+    {
+      "start_frame": 772,
+      "end_exclusive": 849,
+      "subject": "Encimera",
+      "photo": 17
+    },
+    {
+      "start_frame": 849,
+      "end_exclusive": 897,
+      "subject": "Habitaci\u00f3n con vista al canal",
+      "photo": 23
+    },
+    {
+      "start_frame": 897,
+      "end_exclusive": 939,
+      "subject": "Habitaci\u00f3n frontal al canal",
+      "photo": 24
+    },
+    {
+      "start_frame": 939,
+      "end_exclusive": 978,
+      "subject": "Ba\u00f1o y paso",
+      "photo": 27
+    },
+    {
+      "start_frame": 978,
+      "end_exclusive": 1033,
+      "subject": "Ba\u00f1o doble lavabo",
+      "photo": 26
+    },
+    {
+      "start_frame": 1033,
+      "end_exclusive": 1089,
+      "subject": "Lanai",
+      "photo": 36
+    },
+    {
+      "start_frame": 1089,
+      "end_exclusive": 1148,
+      "subject": "Cocina exterior",
+      "photo": 34
+    },
+    {
+      "start_frame": 1148,
+      "end_exclusive": 1205,
+      "subject": "Piscina longitudinal",
+      "photo": 39
+    },
+    {
+      "start_frame": 1205,
+      "end_exclusive": 1248,
+      "subject": "Spa frontal",
+      "photo": 40
+    },
+    {
+      "start_frame": 1248,
+      "end_exclusive": 1317,
+      "subject": "Pasarela junto al agua",
+      "photo": 41
+    },
+    {
+      "start_frame": 1317,
+      "end_exclusive": 1372,
+      "subject": "Muelle lateral",
+      "photo": 43
+    },
+    {
+      "start_frame": 1372,
+      "end_exclusive": 1424,
+      "subject": "Terraza y muelle",
+      "photo": 38
+    },
+    {
+      "start_frame": 1424,
+      "end_exclusive": 1509,
+      "subject": "Garaje y n\u00famero",
+      "photo": 7
+    },
+    {
+      "start_frame": 1509,
+      "end_exclusive": 1578,
+      "subject": "Techo y canal",
+      "photo": 46
+    },
+    {
+      "start_frame": 1578,
+      "end_exclusive": 1647,
+      "subject": "Vest\u00edbulo",
+      "photo": 9
+    },
+    {
+      "start_frame": 1647,
+      "end_exclusive": 1728,
+      "subject": "Terraza y canal",
+      "photo": 37
+    },
+    {
+      "start_frame": 1728,
+      "end_exclusive": 1800,
+      "subject": "Canal detr\u00e1s de la fachada",
+      "photo": 2
+    }
+  ],
+  "accents_s": [
+    1.165,
+    1.595,
+    2.015,
+    2.315,
+    2.445,
+    2.885,
+    3.455,
+    3.885,
+    4.305,
+    4.595,
+    4.745,
+    5.165,
+    5.455,
+    5.735,
+    6.155,
+    6.315,
+    6.595,
+    6.875,
+    7.035,
+    7.465,
+    8.025,
+    8.465,
+    8.875,
+    9.165,
+    9.305,
+    9.755,
+    10.025,
+    10.315,
+    10.735,
+    11.165,
+    11.455,
+    11.585,
+    12.025,
+    12.595,
+    13.025,
+    13.465,
+    13.735,
+    13.875,
+    14.305,
+    14.475,
+    14.595,
+    14.885,
+    15.305,
+    15.455,
+    15.735,
+    15.755,
+    16.025,
+    16.165,
+    16.605,
+    17.175,
+    17.595,
+    18.035,
+    18.305,
+    18.455,
+    18.875,
+    19.455,
+    19.885,
+    20.305,
+    20.735,
+    21.165,
+    21.745,
+    22.165,
+    22.605,
+    22.885,
+    23.015,
+    23.445,
+    23.735,
+    24.025,
+    24.315,
+    24.455,
+    24.595,
+    24.875,
+    25.165,
+    25.305,
+    25.735,
+    26.305,
+    26.735,
+    27.165,
+    27.455,
+    27.585,
+    28.015,
+    28.315,
+    28.595,
+    29.015,
+    29.445,
+    29.745,
+    29.885,
+    30.315,
+    30.885,
+    31.315,
+    31.465,
+    31.745,
+    32.025,
+    32.155,
+    32.595,
+    32.885,
+    33.165,
+    33.595,
+    34.025,
+    34.445,
+    34.875,
+    35.455,
+    35.875,
+    36.305,
+    36.595,
+    36.735,
+    37.175,
+    37.455,
+    37.735,
+    38.875,
+    39.325,
+    39.755,
+    40.165,
+    40.605,
+    41.165,
+    41.595,
+    42.025,
+    42.445,
+    42.885,
+    43.165,
+    43.455,
+    43.885,
+    44.305,
+    44.735,
+    45.165,
+    45.335,
+    45.735,
+    46.165,
+    46.595,
+    47.015,
+    47.455,
+    47.745,
+    48.025,
+    48.455,
+    48.885,
+    49.305,
+    49.745,
+    50.315,
+    50.735,
+    51.165,
+    51.595,
+    52.025,
+    52.315,
+    52.605,
+    53.015,
+    53.455,
+    53.745,
+    53.885,
+    54.315,
+    54.885,
+    55.315,
+    55.745,
+    56.165,
+    56.605,
+    57.165,
+    57.595,
+    58.035,
+    58.445,
+    58.885,
+    59.455,
+    59.875
+  ]
+}
